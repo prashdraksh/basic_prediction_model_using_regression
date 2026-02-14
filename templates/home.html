@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Predection Form</title>
+</head>
+<body>
+
+    <h2>Enter the Information</h2>
+
+    <form action="{{ url_for('home') }}" method="POST">
+        
+        <label>Temperature:</label>
+        <input type="text" name="Temperature" required><br><br>
+
+        <label>RH:</label>
+        <input type="text" name="RH" required><br><br>
+
+        <label>Ws:</label>
+        <input type="text" name="Ws" required><br><br>
+
+        <label>Rain:</label>
+        <input type="text" name="Rain"><br><br>
+
+        <label>FFMC:</label>
+        <input type="text" name="FFMC"><br><br>
+
+        <label>DMC:</label>
+        <input type="text" name="DMC"><br><br>
+
+        <label>ISI:</label>
+        <input type="text" name="ISI"><br><br>
+
+        <label>Classes:</label>
+        <input type="text" name="Classes"><br><br>
+
+        <label>Region:</label>
+        <input type="text" name="Region"><br><br>
+
+        <button type="submit">Submit</button>
+
+    </form>
+
+
+    <h2>Predicted FWI is {{result}}</h2>
+
+</body>
+</html>
